@@ -64,3 +64,5 @@ Herefter vælger du "_Preaching_" i Playlist vinduet.
 Så trykker du tilbage på "_Preachings_" i toppen og trækker det dokument du lige lavede over ovenpå "_Preaching_" i højre side.
 
 ![](https://p221.p4.n0.cdn.getcloudapp.com/items/7KuLDAkK/Screen%20Recording%202020-09-19%20at%2006.31.12.37%20PM.gif?v=46981c659ccc45aba962e5269494013a)
+
+Det samme gør du for eventuelle Infoslides. Her skriver du selvfølgelig blot Infoslides i stedet for prædikantens navn.
