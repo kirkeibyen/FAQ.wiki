@@ -66,3 +66,17 @@ Så trykker du tilbage på "_Preachings_" i toppen og trækker det dokument du l
 ![](https://p221.p4.n0.cdn.getcloudapp.com/items/7KuLDAkK/Screen%20Recording%202020-09-19%20at%2006.31.12.37%20PM.gif?v=46981c659ccc45aba962e5269494013a)
 
 Det samme gør du for eventuelle Infoslides. Her skriver du selvfølgelig blot Infoslides i stedet for prædikantens navn.
+
+# Skift mellem Stage Displays
+Vi har et Stage Display, Fallback Display, Confidence monitor eller hvad man ønsker at kalde den, for at kunne give sangerne en hjælp til at huske formen på sange og for at holde prædikanten on-time. Det er derfor vigtigt at du som Lyrics ansvarlig skifter mellem de to views vi har.
+
+Stage Display for Worship ser sådan her ud:
+![](https://p221.p4.n0.cdn.getcloudapp.com/items/lluYrk8q/Image%202020-09-19%20at%206.41.27%20PM.png?v=f6a0db66048f10cc836de67cb4130f7a)
+
+Stage Display for Prædiken ser sådan her ud:
+
+![](https://p221.p4.n0.cdn.getcloudapp.com/items/Blu5kDqZ/Image%202020-09-19%20at%206.42.34%20PM.png?v=3e82c45a8a9547e6e4709f402c20aa1b)
+
+Du skifter mellem de to visninger ved at gå op i "_Screen_" og vælge "_Stage_"
+
+![](https://p221.p4.n0.cdn.getcloudapp.com/items/geuznpBO/Image%202020-09-19%20at%206.43.31%20PM.png?v=0c3938763b1fe921dd87fe645545e757)
