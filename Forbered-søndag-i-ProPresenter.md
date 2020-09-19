@@ -95,3 +95,12 @@ Her vælger du "_Countdown_" i venstre side og indtaster hvornår gudstjenesten 
 For at fjerne den igen skal du trykke på papirsflyveren i højre side.
 
 ![](https://p221.p4.n0.cdn.getcloudapp.com/items/qGuNkRGD/Image%202020-09-19%20at%206.55.06%20PM.png?v=1c6fc78d8888b678f41d353d4f5d2fdb)
+
+# Musik før og efter gudstjenesten
+Både før og efter gudstjenesten skal afspilles musik. Der bliver brugt licensfrit musik som ligger i ProPresenter. Du starter det ved at vælge en af filerne i højre side. 
+
+![](https://p221.p4.n0.cdn.getcloudapp.com/items/2NuynPLw/Image%202020-09-19%20at%207.02.55%20PM.png?v=c23d5336365e05d665f97c432839bf64)
+
+Du stopper det igen ved at trykke på noden i øverste højre hjørne.
+
+![](https://p221.p4.n0.cdn.getcloudapp.com/items/WnuJokg7/Image%202020-09-19%20at%207.03.18%20PM.png?v=f6eb4cf5aa894ff39d1b70875628fa40)
