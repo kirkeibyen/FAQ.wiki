@@ -83,3 +83,15 @@ Du skifter mellem de to visninger ved at gå op i "_Screen_" og vælge "_Stage_"
 
 Dette gøres manuelt i skift mellem lovsang og prædiken. Husk det nu. Sangere har svært ved at læse teksten i Preaching view og prædikanten kan ikke se sine slides i Worshop view.
 
+# Start Countdown inden mødet
+Inden mødet starter skal der startes en countdown. For at vi kan køre infoslides helt til mødet starter bruger vi en i højre hjørne. Du aktiverer den nemt fra knappen "_Messages_". 
+
+![](https://p221.p4.n0.cdn.getcloudapp.com/items/YEuoLP6J/Image%202020-09-19%20at%206.51.38%20PM.png?v=b03111c452c4ca1377f7e0f3b1daa0e8https://p221.p4.n0.cdn.getcloudapp.com/items/YEuoLP6J/Image%202020-09-19%20at%206.51.38%20PM.png?v=b03111c452c4ca1377f7e0f3b1daa0e8)
+
+Her vælger du "_Countdown_" i venstre side og indtaster hvornår gudstjenesten starter. Husk at bruge AM/PM. 24hrs virker ikke altid. Når du har indtastet dette trykker du blot "_Show_". Herefter vises countdown på skærmen.
+
+![](https://p221.p4.n0.cdn.getcloudapp.com/items/v1u2ZjzY/Image%202020-09-19%20at%206.53.05%20PM.png?v=ca9aa33566d5c74df89a32014c27b0d1)
+
+For at fjerne den igen skal du trykke på papirsflyveren i højre side.
+
+![](https://p221.p4.n0.cdn.getcloudapp.com/items/qGuNkRGD/Image%202020-09-19%20at%206.55.06%20PM.png?v=1c6fc78d8888b678f41d353d4f5d2fdb)
