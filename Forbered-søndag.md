@@ -38,20 +38,29 @@ Er et element placeret forkert kan du nemt "_Unlinke_" dokumentet og indsætte e
 
 # Læg slides fra prædikant ind
 
-Det er nu blevet tid til at tilføje slides fra prædikanten. Disse er sendt til computerens email "_imac@kirkeibyen.dk_" og skal ankomme til computeren senest fredag aften. Er de ikke det, kan du måske nå at lægge dem ind, **men det er fuldt legalt at sige nej**.
+Det er nu blevet tid til at tilføje slides fra prædikanten. Disse er lagt ind i computerens OneDrive drev og skal ankomme til computeren senest fredag aften. Er de ikke det, kan du måske nå at lægge dem ind, **men det er fuldt legalt at sige nej**.
 
 I venstre side bevæger du dig over i biblioteket "_Preachings_". Med det valgt trykker du på det lille "+" og denne gang vælger du "_New Presentation_".
 
 Her navngiver du præsentationen med År, Måned, Dag AM/PM efterfulgt af prædikanten.
 ![](https://p221.p4.n0.cdn.getcloudapp.com/items/GGuRD42N/Image%202020-09-19%20at%206.03.07%20PM.png?v=b4e3a03b4b6cc8b999dabadb3b1b6fbf)
 
-Herefter skal vi have fat i de slides prædikanten har sendt. De bør være sendt i JPG eller PNG format. Du skal derfor åbne Mail programmet i bunden af skærmen. Find herefter mailen fra prædikanten og vælg "_Gem alle vedhæftede filer_".
+Herefter skal du ud i File Explorer og finde "_Services_" i venstre side. Her ligger der mapper for alle gudstjenester i den nærmeste tid. Her finder du den du er ved at forberede og åbner mappen. Her finder du billederne prædikanten har forberedt. Disse **SKAL** være i PNG. Ellers kan ProPresenter af en eller anden grund ikke arbejde med dem...
 
-![](https://p221.p4.n0.cdn.getcloudapp.com/items/kpub06K7/Image%202020-09-19%20at%206.10.09%20PM.png?v=afa076a4e58a724db6d75b2c8954b927)
+Herefter trækkes billederne blot ind ovenpå dokumentet i ProPresenter.
 
-Gem dem i en mappe i mappen "_Preachings_" med samme navn som dokumentet fra før.
+![](https://p221.p4.n0.cdn.getcloudapp.com/items/RBuO8Em7/Screen%20Recording%202020-09-19%20at%2006.26.42.94%20PM.gif?v=28ca30ecf58c48ac69b3823e6736983a)
 
-![](https://p221.p4.n0.cdn.getcloudapp.com/items/rRu7rWGg/Image%202020-09-19%20at%206.10.54%20PM.png?v=dffcafa47db0dfc9ee4c1e49004637ef)
+Du skal lige tjekke efter at de ligger i korrekt rækkefølge.
 
-Åben mappen i File Explorer og træk billederne ind over dokumentet i ProPresenter.
+Nu går du tilbage til gudstjenesten du arbejder på i venstre side af ProPresenter.
 
+![](https://p221.p4.n0.cdn.getcloudapp.com/items/Jru60noQ/Image%202020-09-19%20at%206.28.25%20PM.png?v=96aed98a5a01425b233aa203edc63747)
+
+Herefter vælger du "_Preaching_" i Playlist vinduet.
+
+![](https://p221.p4.n0.cdn.getcloudapp.com/items/geuznpyj/Image%202020-09-19%20at%206.29.05%20PM.png?v=35c10dbdd91070899c7893f841f0998a)
+
+Så trykker du tilbage på "_Preachings_" i toppen og trækker det dokument du lige lavede over ovenpå "_Preaching_" i højre side.
+
+![](https://p221.p4.n0.cdn.getcloudapp.com/items/7KuLDAkK/Screen%20Recording%202020-09-19%20at%2006.31.12.37%20PM.gif?v=46981c659ccc45aba962e5269494013a)
