@@ -80,3 +80,6 @@ Stage Display for Prædiken ser sådan her ud:
 Du skifter mellem de to visninger ved at gå op i "_Screen_" og vælge "_Stage_"
 
 ![](https://p221.p4.n0.cdn.getcloudapp.com/items/geuznpBO/Image%202020-09-19%20at%206.43.31%20PM.png?v=0c3938763b1fe921dd87fe645545e757)
+
+Dette gøres manuelt i skift mellem lovsang og prædiken. Husk det nu. Sangere har svært ved at læse teksten i Preaching view og prædikanten kan ikke se sine slides i Worshop view.
+
